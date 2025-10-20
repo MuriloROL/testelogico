@@ -90,24 +90,6 @@ cd pergunta_4
 node script.js
 ```
 
-### Execução de Todas as Perguntas
-```bash
-# Executar todas as perguntas sequencialmente
-for dir in pergunta_*; do
-    echo "=== Executando $dir ==="
-    cd "$dir"
-    node script.js
-    cd ..
-    echo
-done
-```
-
-### Execução no Navegador (Opcional)
-1. Abra o arquivo `script.js` de qualquer pergunta
-2. Copie o conteúdo
-3. Abra o console do navegador (F12)
-4. Cole e execute o código
-
 ## 📊 Características das Soluções
 
 - **Cobertura de Testes**: Cada solução inclui casos de teste abrangentes
